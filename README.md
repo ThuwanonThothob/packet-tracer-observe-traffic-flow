@@ -24,7 +24,6 @@ XYZ LLC is a growing startup with about 150 devices on a single IPv4 network sha
 3. From **Sales 2**, ping Sales 1 and step through with **Capture then Forward**.
 4. Inspect the first PDU, then continue until a differently colored PDU appears at Sales 2.
 
-![ARP request flooding the flat LAN](screenshots/01-unrouted-arp.png)
 
 ### Findings
 
@@ -52,8 +51,6 @@ ipconfig /renew
 ```
 The Edge router runs a DHCP server with a pool per interface.
 
-![Finance 2 addressing](screenshots/02-finance-ipconfig.png)
-
 ### Resulting networks
 
 | Department | Network | Example |
@@ -69,8 +66,6 @@ The Edge router runs a DHCP server with a pool per interface.
 1. Clear the ARP cache on Sales 2.
 2. In Simulation mode, ping Sales 1 from Sales 2 and step through the PDUs.
 3. Repeat by pinging hosts in other departments and the Internet server.
-
-![ARP stays inside the department](screenshots/03-routed-arp.png)
 
 ### Findings
 
@@ -106,17 +101,6 @@ The Edge router runs a DHCP server with a pool per interface.
 - How DHCP on a router supplies different address ranges per interface
 - How to use Simulation mode to prove behavior instead of just describing it
 
-## Files
-
-```
-.
-├── README.md
-├── observe-traffic-flow-routed-network.pka    # Packet Tracer activity file
-└── screenshots/
-    ├── 01-unrouted-arp.png
-    ├── 02-finance-ipconfig.png
-    └── 03-routed-arp.png
-```
 
 ## Source
 
